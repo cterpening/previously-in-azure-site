@@ -1,2 +1,3 @@
-# previously-in-azure-site
-Move notice for the former Previously in Azure podcast address. The active site is at /previously-in-azure/.
+# Previously in Azure has moved
+
+This repository only serves the notice at the former website address. Visit the [current podcast site](https://cterpening.github.io/previously-in-azure/) or the [active public site repository](https://github.com/cterpening/previously-in-azure).
